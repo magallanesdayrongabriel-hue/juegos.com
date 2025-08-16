@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style_game.css">
+    <title>Eco-Aventura</title>
+</head>
+<body>
+    <div class="container">
+        <h1>🌳 Eco-Aventura 🌍</h1>
+        <div id="category-screen">
+            <h2>Elige una categoria</h2>
+            <div id="category-buttons">
+                <button class="category-btn" data-category="reciclaje">♻️ Reciclaje</button>
+                <button class="category-btn" data-category="agua">💧 Agua</button>
+                <button class="category-btn" data-category="plantas">🌱 Plantas</button>
+                <button class="category-btn" data-category="animales">🐼 Animales</button>
+                <button class="category-btn" data-category="energia">⚡️ Energía</button>
+            </div>
+        </div>
+        <div id="game-screen" class="hidden">
+            <h2 id="question"></h2>
+            <div id="options-container">
+                <button class="option-btn" id="btn-a"></button>
+                <button class="option-btn" id="btn-b"></button>
+                <button class="option-btn" id="btn-c"></button>
+            </div>
+            <p id="feedback"></p>
+             <button id="back-btn">Regresar a Categorías</button>
+        </div>
+        <p id="score">Puntaje:0</p>
+    </div>
+    <script src="script_game.js"></script>
+</body>
+</html>
